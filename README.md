@@ -1,8 +1,8 @@
-# [Cheerio AI 👀](https://cheerioai.fun), your personal cheerleader! 
+# [Cheerio AI 👀](https://cheerioai.tiborudvari.com), your personal cheerleader! 
 
-[![Built with love and AI](https://img.shields.io/badge/-Built%20with%20%E2%9D%A4%EF%B8%8F_and_AI-930DE9)](https://cheerioai.fun)
-[![Makes people smile](https://img.shields.io/badge/-Makes%20people%20smile%20%F0%9F%AB%A0-930DE9)](https://cheerioai.fun)
-[![Try it out](https://img.shields.io/badge/-Try%20it%20out%20%F0%9F%8E%89-930DE9)](https://cheerioai.fun)
+[![Built with love and AI](https://img.shields.io/badge/-Built%20with%20%E2%9D%A4%EF%B8%8F_and_AI-930DE9)](https://cheerioai.tiborudvari.com)
+[![Makes people smile](https://img.shields.io/badge/-Makes%20people%20smile%20%F0%9F%AB%A0-930DE9)](https://cheerioai.tiborudvari.com)
+[![Try it out](https://img.shields.io/badge/-Try%20it%20out%20%F0%9F%8E%89-930DE9)](https://cheerioai.tiborudvari.com)
 
 ![Dumbbel loop](./assets/2303051447-dumbbel-andrea-loop.gif)
 
@@ -13,6 +13,6 @@ Cheerio AI is a fitness assistant that can learn any exercise you throw at it. N
 So, if you’re looking to inject some fun and excitement into your fitness routine, give Cheerio AI a try! With its upbeat attitude and tracking capabilities, it’s the perfect workout companion for anyone looking to stay fit and fabulous.
 
 A project by [Amaury Hamon](http://amauryhamon.com/) and [Tibor Udvari](https://tiborudvari.com/)
-[Website](https://cheerioai.fun)
+[Website](https://cheerioai.tiborudvari.com)
 
 Developed during a one week workshop with @mat-lo / [Matteo Loglio](https://matlo.me/) at [HEAD Media Design](https://www.hesge.ch/head/en/programs-research/master-arts-media-design). 
